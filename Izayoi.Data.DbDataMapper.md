@@ -143,17 +143,6 @@ public class Example()
 }
 ~~~
 
-## Available Databases
-
-A Database with a package that implements classes that inherit from the `DbCommand` and `DbDataReader` classes.
-
-|Database|Nuget|GitHub|Project|
-|--|--|--|--|
-|MySQL|[MySqlConnector](https://www.nuget.org/packages/MySqlConnector/)|[MySqlConnector](https://github.com/mysql-net/MySqlConnector)|[mysqlconnector.net](https://mysqlconnector.net/)|
-|PostgreSQL|[Npgsql](https://www.nuget.org/packages/Npgsql/)|[Npgsql](https://github.com/npgsql/npgsql)|[Npgsql](https://www.npgsql.org/)|
-|SQL Server|[Microsoft.Data.Sqlclient](https://www.nuget.org/packages/Microsoft.Data.Sqlclient/)|-|-|
-|SQLite|[Microsoft.Data.Sqlite](https://www.nuget.org/packages/Microsoft.Data.Sqlite)|-|-|
-
 ## Regarding Mapping Object
 
 - If the `[Table]` attribute is not defined, the class name is used as the table name.
