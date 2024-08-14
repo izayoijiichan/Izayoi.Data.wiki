@@ -70,3 +70,9 @@ The default value is false.
 
 [[Example.QueryOption]]
 
+## Applies to
+
+|Product|Versions|
+|--|--|
+|.NET|8|
+
