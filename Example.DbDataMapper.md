@@ -1,13 +1,5 @@
 ## Examples
 
-### Database
-
-[[Example.Database]]
-
-### Mapping Classes
-
-[Example.Map_Class](Example.Map_Class)
-
 ### DbDataMapper
 
 ~~~csharp
@@ -58,3 +50,11 @@ public class Example()
     }
 }
 ~~~
+
+### Database
+
+[[Example.Database]]
+
+### Mapping Classes
+
+[Example.Map_Class](Example.Map_Class)
