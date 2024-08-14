@@ -28,14 +28,14 @@
 
 |Class|Cateogory|Remarks|
 |--|--|--|
-|[QueryBuilder](API/Query/Builders/QueryBuilder.md)|Builder|A query builder.|
-|[QueryOption](API/Query/QueryOption.md)|Option|A build option.|
-|[BindParameter](API/Query/Parameters/BindParameter.md)|Parameter|A bind paremeter.|
-|[BindParameterCollection](API/Query/Parameters/BindParameterCollection.md)|Parameter|List of the bind parameters.|
-|[Select](API/Query/Dml/Select.md)|DML|A select source.|
-|[Insert](API/Query/Dml/Insert.md)|DML|An insert source.|
-|[Update](API/Query/Dml/Update.md)|DML|An update source.|
-|[Delete](API/Query/Dml/Delete.md)|DML|A delete source.|
+|[QueryOption](Izayoi.Data.Query.QueryOption)|Option|A build option.|
+|[QueryBuilder](Izayoi.Data.Query.QueryBuilder)|Builder|A query builder.|
+|[Select](Izayoi.Data.Query.Select)|DML|A select source.|
+|[Insert](Izayoi.Data.Query.Insert)|DML|An insert source.|
+|[Update](Izayoi.Data.Query.Update)|DML|An update source.|
+|[Delete](Izayoi.Data.Query.Delete)|DML|A delete source.|
+|[BindParameter](Izayoi.Data.Query.BindParameter)|Parameter|A bind paremeter.|
+|[BindParameterCollection](Izayoi.Data.Query.BindParameterCollection)|Parameter|List of the bind parameters.|
 
 ## Available Databases
 
