@@ -21,8 +21,8 @@
 
 |Class|Cateogory|Remarks|
 |--|--|--|
-|[DbCommandAdapter](API/DbCommandAdapter/DbCommandAdapter.md)|Command|A DB command adapter.|
-|[DbDataMapper](API/DbDataMapper/DbDataMapper.md)|Mapper|A DB data mapper.|
+|[DbCommandAdapter](Izayoi.Data.DbCommandAdapter)|Command|A DB command adapter.|
+|[DbDataMapper](Izayoi.Data.DbDataMapper)|Mapper|A DB data mapper.|
 
 ### Izayoi.Data.Query
 
