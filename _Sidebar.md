@@ -17,4 +17,8 @@ Examples
 - [Map Class](Example.Map_Class)
 - [DbCommandAdapter](Example.DbCommandAdapter)
 - [QueryOption](Example.QueryOption)
-- [QueryBuilder](Example.QueryBuilder)
+- QueryBuilder
+  - [Select](Example.QueryBuilder.Select)
+  - [Create](Example.QueryBuilder.Insert)
+  - [Update](Example.QueryBuilder.Update)
+  - [Delete](Example.QueryBuilder.Delete)
