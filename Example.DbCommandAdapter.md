@@ -1,13 +1,5 @@
 ## Examples
 
-### Database
-
-[[Example.Database]]
-
-### Map Classes
-
-[Example.Map_Class](Example.Map_Class)
-
 ### DbCommandAdapter
 
 ~~~csharp
@@ -322,3 +314,11 @@ public class PostRepository
     }
 }
 ~~~
+
+### Database
+
+[[Example.Database]]
+
+### Map Classes
+
+[Example.Map_Class](Example.Map_Class)
