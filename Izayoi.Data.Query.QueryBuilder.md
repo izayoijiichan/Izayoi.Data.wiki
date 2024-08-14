@@ -35,11 +35,11 @@ IUpdateQueryBuilder
 
 ## Properties
 
-#### `QueryOption` [QueryOption](../QueryOption.md)
+#### `QueryOption` [QueryOption](Izayoi.Data.Query.QueryOption)
 
 Gets the query option.
 
-#### `Parameters` [BindParameterCollection](../Parameters/BindParameterCollection.md)
+#### `Parameters` [BindParameterCollection](Izayoi.Data.Query.BindParameterCollection)
 
 
 Gets the bind parameters.
@@ -48,10 +48,10 @@ Gets the bind parameters.
 
 |Name|Returns|Summary|
 |--|--|--|
-|Build(in Delete delete)|bool|Builds the specified [delete](../Dml/Delete.md).|
-|Build(in Insert insert)|bool|Builds the specified [insert](../Dml/Insert.md).|
-|Build(in Select select)|bool|Builds the specified [select](../Dml/Select.md).|
-|Build(in Update update)|bool|Builds the specified [update](../Dml/Update.md).|
+|Build(in Delete delete)|bool|Builds the specified [delete](Izayoi.Data.Query.Delete).|
+|Build(in Insert insert)|bool|Builds the specified [insert](Izayoi.Data.Query.Insert).|
+|Build(in Select select)|bool|Builds the specified [select](Izayoi.Data.Query.Select).|
+|Build(in Update update)|bool|Builds the specified [update](Izayoi.Data.Query.Update).|
 |Clean()|bool|Clear the query and parameters.|
 |GetQuery()|string|Get the query.|
 |GetParameters()|BindParameterCollection|Get the parameters.|
