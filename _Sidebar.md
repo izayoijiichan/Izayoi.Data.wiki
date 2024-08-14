@@ -16,6 +16,7 @@ Examples
 - [Database](Example.Database)
 - [Map Class](Example.Map_Class)
 - [DbCommandAdapter](Example.DbCommandAdapter)
+- [DbDataMapper](Example.DbDataMapper)
 - [QueryOption](Example.QueryOption)
 - QueryBuilder
   - [Select](Example.QueryBuilder.Select)
