@@ -1,6 +1,6 @@
 # DbDataMapper
 
-[Izayoi.Data](Home)
+[Home](Home)
 
 ## Definition
 
