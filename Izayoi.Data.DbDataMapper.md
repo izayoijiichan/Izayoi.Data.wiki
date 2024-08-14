@@ -1,7 +1,5 @@
 # DbDataMapper
 
-[Home](Home)
-
 ## Definition
 
 |||
