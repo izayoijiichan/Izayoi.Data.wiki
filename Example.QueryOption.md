@@ -1,5 +1,6 @@
-
 ## Examples
+
+### QueryOption
 
 ~~~csharp
 using Izayoi.Data.Query;
