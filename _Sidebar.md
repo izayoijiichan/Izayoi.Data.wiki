@@ -13,4 +13,6 @@
   - [BindParameterCollection](Izayoi.Data.Query.BindParameterCollection)
 
 Examples
-- [Database](Examples.Database)
+- [Database](Example.Database)
+- [Map Class](Example.Map_Class)
+- [DbCommandAdapter](Example.DbCommandAdapter)
