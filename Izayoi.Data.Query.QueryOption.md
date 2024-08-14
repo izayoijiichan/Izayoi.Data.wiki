@@ -1,7 +1,5 @@
 # QueryOption
 
-[[Home]]
-
 ## Definition
 
 |||
