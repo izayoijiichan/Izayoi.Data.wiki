@@ -1,7 +1,5 @@
 # DbCommandAdapter
 
-[Home](Home)
-
 ## Definition
 
 |||
