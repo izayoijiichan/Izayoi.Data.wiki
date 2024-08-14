@@ -59,3 +59,9 @@ Gets the bind parameters.
 ## Examples
 
 [[Example.QueryBuilder]]
+
+## Applies to
+
+|Product|Versions|
+|--|--|
+|.NET|8|
