@@ -52,6 +52,8 @@ Reuse a `DbDataMapper` object whenever possible.
 
 ## Examples
 
+### Database
+
 ~~~sql
 -- SQL Server Example
 CREATE TABLE [dbo].[users] (
@@ -63,6 +65,8 @@ CREATE TABLE [dbo].[users] (
     PRIMARY KEY CLUSTERED ([id] ASC)
 );
 ~~~
+
+### Mapping Class
 
 ~~~csharp
 using System;
@@ -93,6 +97,13 @@ public class User
     public int IgnoreProperty { get; set; }
 }
 ~~~
+
+- If the `[Table]` attribute is not defined, the class name is used as the table name.
+- If the `[Column]` attribute is not defined, the property name is used as the column name.
+- If the `[NotMapped]` attribute is defined, the property is excluded from the mapping.
+- The `[Key]` attribute is set to the primary key, but is not used by the `DbDataMapper` alone. (It is used when combined with the `DbCommandAdapter` class.)
+
+### Data Access
 
 ~~~csharp
 using System.Collections.Generic;
@@ -142,13 +153,6 @@ public class Example()
     }
 }
 ~~~
-
-## Regarding Mapping Object
-
-- If the `[Table]` attribute is not defined, the class name is used as the table name.
-- If the `[Column]` attribute is not defined, the property name is used as the column name.
-- If the `[NotMapped]` attribute is defined, the property is excluded from the mapping.
-- The `[Key]` attribute is set to the primary key, but is not used by the `DbDataMapper` alone. (It is used when combined with the `DbCommandAdapter` class.)
 
 ## Applies to
 
