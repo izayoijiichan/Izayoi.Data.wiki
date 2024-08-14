@@ -58,7 +58,10 @@ Gets the bind parameters.
 
 ## Examples
 
-[[Example.QueryBuilder.Select]]
+- [[Example.QueryBuilder.Select]]
+- [[Example.QueryBuilder.Create]]
+- [[Example.QueryBuilder.Update]]
+- [[Example.QueryBuilder.Delete]]
 
 ## Applies to
 
