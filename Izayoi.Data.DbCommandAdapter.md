@@ -1,6 +1,6 @@
 # DbCommandAdapter
 
-[Izayoi.Data](Home)
+[Home](Home)
 
 ## Definition
 
