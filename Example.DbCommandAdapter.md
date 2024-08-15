@@ -146,6 +146,7 @@ public class UserRepository
                 .AddWhere("id", "=", user.Id)
                 .AddSet("name", user.Name)
                 .AddSet("age", user.Age)
+                .AddSet("gender", user.Gender)
                 .AddSet("updated_at", DateTime.UtcNow);
 
             // UPDATE
@@ -153,7 +154,8 @@ public class UserRepository
             // SET
             //   name = @s_0,
             //   age = @s_1,
-            //   update_at = @s_2
+            //   gender = @s_2,
+            //   update_at = @s_3
             // WHERE
             //   id = @w_0
 
