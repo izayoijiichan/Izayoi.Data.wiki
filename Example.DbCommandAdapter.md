@@ -105,7 +105,7 @@ public class UserRepository
         return users.FirstOrDefault();
     }
 
-    public async Task<User> AddUserAsync(string name, string age, CancellationToken cancellationToken)
+    public async Task<User> AddUserAsync(string name, byte age, GenderType gender, CancellationToken cancellationToken)
     {
         // CreateConnection -> CreateCommand -> Connection.Open
 
@@ -114,6 +114,7 @@ public class UserRepository
             Id = 0,
             Name = name,
             Age = age,
+            Gender = gender,
             CreatedAt = DateTime.UtcNow,
             UpdatedAt = DateTime.UtcNow,
         };
