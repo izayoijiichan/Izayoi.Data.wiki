@@ -1,27 +1,5 @@
 # Izayoi.Data
 
-## Classes
-
-### Izayoi.Data
-
-|Class|Cateogory|Remarks|
-|--|--|--|
-|[DbCommandAdapter](Izayoi.Data.DbCommandAdapter)|Command|A DB command adapter.|
-|[DbDataMapper](Izayoi.Data.DbDataMapper)|Mapper|A DB data mapper.|
-
-### Izayoi.Data.Query
-
-|Class|Cateogory|Remarks|
-|--|--|--|
-|[QueryOption](Izayoi.Data.Query.QueryOption)|Option|A build option.|
-|[QueryBuilder](Izayoi.Data.Query.QueryBuilder)|Builder|A query builder.|
-|[Select](Izayoi.Data.Query.Select)|DML|A select source.|
-|[Insert](Izayoi.Data.Query.Insert)|DML|An insert source.|
-|[Update](Izayoi.Data.Query.Update)|DML|An update source.|
-|[Delete](Izayoi.Data.Query.Delete)|DML|A delete source.|
-|[BindParameter](Izayoi.Data.Query.BindParameter)|Parameter|A bind paremeter.|
-|[BindParameterCollection](Izayoi.Data.Query.BindParameterCollection)|Parameter|List of the bind parameters.|
-
 ## Installation
 
 |Package Name|Nuget|GitHub|
@@ -44,6 +22,28 @@
 |--|
 |Izayoi.Data|
 |Izayoi.Data.Query|
+
+## Classes
+
+### Izayoi.Data
+
+|Class|Cateogory|Remarks|
+|--|--|--|
+|[DbCommandAdapter](Izayoi.Data.DbCommandAdapter)|Command|A DB command adapter.|
+|[DbDataMapper](Izayoi.Data.DbDataMapper)|Mapper|A DB data mapper.|
+
+### Izayoi.Data.Query
+
+|Class|Cateogory|Remarks|
+|--|--|--|
+|[QueryOption](Izayoi.Data.Query.QueryOption)|Option|A build option.|
+|[QueryBuilder](Izayoi.Data.Query.QueryBuilder)|Builder|A query builder.|
+|[Select](Izayoi.Data.Query.Select)|DML|A select source.|
+|[Insert](Izayoi.Data.Query.Insert)|DML|An insert source.|
+|[Update](Izayoi.Data.Query.Update)|DML|An update source.|
+|[Delete](Izayoi.Data.Query.Delete)|DML|A delete source.|
+|[BindParameter](Izayoi.Data.Query.BindParameter)|Parameter|A bind paremeter.|
+|[BindParameterCollection](Izayoi.Data.Query.BindParameterCollection)|Parameter|List of the bind parameters.|
 
 ## Available Databases
 
