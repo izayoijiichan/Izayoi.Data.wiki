@@ -54,6 +54,7 @@ WHERE clause
 |SetTable(string schemaName, string tableName, string tableAlias)|Update|
 |AddSet(Set set)|Update|
 |AddSet(string columnName, object? value)|Update|
+|AddSet(string columnName, object? value, DbType dbType)|Update|
 |AddSet(string columnName, object? value, bool isExpression)|Update|
 |ClearSets()|Update|
 |SetFrom(string tableName)|Update|
