@@ -59,4 +59,6 @@ It cannot be used when using the VALUES clause.
 |AddColumn(string columnName)|Insert|
 |AddValue(Value value)|Insert|
 |AddValue(string columnName, object? value)|Insert|
+|AddValue(string columnName, object? value, DbType dbType)|Insert|
+|AddValue(string columnName, object? value, bool isExpression)|Insert|
 |ClearValues()|Insert|
