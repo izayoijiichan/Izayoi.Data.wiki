@@ -21,13 +21,6 @@ Object -> DbDataMapper
 |Name|Summary|
 |--|--|
 |DbDataMapper()|Initializes an instance of the DbDataMapper class.|
-|DbDataMapper(bool ignoreException)|Initializes a new instance of the DbDataMapper class with the specified ignoreException.|
-
-## Properties
-
-#### `IgnoreException` bool
-
-If true, exceptions raised by SetPropertyValueAsync method are ignored.
 
 ## Methods
 
