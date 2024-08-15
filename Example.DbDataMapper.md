@@ -17,7 +17,7 @@ public class Example()
 
     private readonly DbDataMapper dbDataMapper = new();
 
-    public async Task Method(CancellationToken cancellationToken)
+    public async Task<List<User>> GetUsers(CancellationToken cancellationToken)
     {
         using SqlConnection dbConnection = new(dbConnectionString);
 
@@ -47,6 +47,29 @@ public class Example()
         }
 
         dbConnection.Close();
+
+        return users;
+    }
+
+    public async Task<User?> GetUser(int userId, CancellationToken cancellationToken)
+    {
+        using SqlConnection dbConnection = new(dbConnectionString);
+
+        using SqlCommand dbCommand = dbConnection.CreateCommand();
+
+        dbConnection.Open();
+
+        dbCommand.CommandText = "SELECT * FROM dbo.users WHERE id = @id";
+
+        dbCommand.Parameters.Add(new SqliteParameter("@id", userId));
+
+        using SqlDataReader dbDataReader = await dbCommand.ExecuteReaderAsync(cancellationToken);
+
+        User? user = await dbDataMapper.ReadToObjectAsync<User>(dbDataReader, cancellationToken);
+
+        dbConnection.Close();
+
+        return user;
     }
 }
 ~~~
