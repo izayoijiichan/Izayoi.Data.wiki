@@ -1,20 +1,5 @@
 # Izayoi.Data
 
-## Assemblies
-
-|Assembly|
-|--|
-|Izayoi.Data.DbCommandAdapter.dll|
-|Izayoi.Data.DbDataMapper.dll|
-|Izayoi.Data.Query.dll|
-
-## Namespaces
-
-|Namespace|
-|--|
-|Izayoi.Data|
-|Izayoi.Data.Query|
-
 ## Classes
 
 ### Izayoi.Data
@@ -36,6 +21,29 @@
 |[Delete](Izayoi.Data.Query.Delete)|DML|A delete source.|
 |[BindParameter](Izayoi.Data.Query.BindParameter)|Parameter|A bind paremeter.|
 |[BindParameterCollection](Izayoi.Data.Query.BindParameterCollection)|Parameter|List of the bind parameters.|
+
+## Installation
+
+|Package Name|Nuget|GitHub|
+|--|--|--|
+|Izayoi.Data.DbCommandAdapter|Izayoi.Data.DbCommandAdapter|Izayoi.Data|
+|Izayoi.Data.DbDataMapper|Izayoi.Data.DbDataMapper|Izayoi.Data|
+|Izayoi.Data.Query|Izayoi.Data.Query|Izayoi.Data|
+
+## Assemblies
+
+|Assembly|
+|--|
+|Izayoi.Data.DbCommandAdapter.dll|
+|Izayoi.Data.DbDataMapper.dll|
+|Izayoi.Data.Query.dll|
+
+## Namespaces
+
+|Namespace|
+|--|
+|Izayoi.Data|
+|Izayoi.Data.Query|
 
 ## Available Databases
 
