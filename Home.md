@@ -2,11 +2,11 @@
 
 ## Installation
 
-|Package Name|Nuget|GitHub|
-|--|--|--|
-|Izayoi.Data.DbCommandAdapter|Izayoi.Data.DbCommandAdapter|Izayoi.Data|
-|Izayoi.Data.DbDataMapper|Izayoi.Data.DbDataMapper|Izayoi.Data|
-|Izayoi.Data.Query|Izayoi.Data.Query|Izayoi.Data|
+|Package Name|Nuget|
+|--|--|
+|Izayoi.Data.DbCommandAdapter|[Izayoi.Data.DbCommandAdapter](https://www.nuget.org/packages/Izayoi.Data.DbCommandAdapter)|
+|Izayoi.Data.DbDataMapper|[Izayoi.Data.DbDataMapper](https://www.nuget.org/packages/Izayoi.Data.DbDataMapper)|
+|Izayoi.Data.Query|[Izayoi.Data.Query](https://www.nuget.org/packages/Izayoi.Data.Query)|
 
 ## Assemblies
 
