@@ -90,8 +90,8 @@ Use only in SQL Server.
 |AddJoin(JType type, string schemaName, string tableName, string tableAlias, string condition)|Select|
 |ClearJoin()|Select|
 |AddField(Field field)|Select|
-|AddField(string fieldName)|Select|
-|Select AddField(string fieldName, string fieldAlias, bool isExpression = false)|Select|
+|AddField(string fieldName, bool? isExpression = null)|Select|
+|Select AddField(string fieldName, string fieldAlias, bool? isExpression = null)|Select|
 |ClearFields()|Select|
 |AddWhere(SearchCondition searchCondition)|Select|
 |AddWhere(string fieldName, string operate, object? value = null)|Select|
