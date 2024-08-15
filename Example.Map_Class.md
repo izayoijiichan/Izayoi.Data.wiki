@@ -21,6 +21,9 @@ public class User
     [Column("age")]
     public byte Age { get; set; }
 
+    [Column("gender")]
+    public GenderType Gender { get; set; }
+
     [Column("created_at")]
     public DateTime CreatedAt { get; set; }
 
