@@ -54,7 +54,7 @@ Gets the bind parameters.
 |Build(in Update update)|bool|Builds the specified [update](Izayoi.Data.Query.Update).|
 |Clean()|bool|Clear the query and parameters.|
 |GetQuery()|string|Get the query.|
-|GetParameters()|BindParameterCollection|Get the parameters.|
+|GetParameters()|[BindParameterCollection](Izayoi.Data.Query.BindParameterCollection)|Get the parameters.|
 
 ## Examples
 
