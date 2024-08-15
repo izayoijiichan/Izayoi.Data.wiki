@@ -29,7 +29,7 @@ public class Example()
 
         // Select method A
         {
-            dbCommand.CommandText = "SELECT * FROM dbo.users";
+            dbCommand.CommandText = "SELECT * FROM users";
 
             using SqlDataReader dbDataReader = await dbCommand.ExecuteReaderAsync(cancellationToken);
 
@@ -37,7 +37,7 @@ public class Example()
         }
         // Select method B
         {
-            dbCommand.CommandText = "SELECT * FROM dbo.users";
+            dbCommand.CommandText = "SELECT * FROM users";
 
             users = await dbDataMapper.ExecuteQueryAsync<User>(dbCommand, cancellationToken);
         }
@@ -59,7 +59,7 @@ public class Example()
 
         dbConnection.Open();
 
-        dbCommand.CommandText = "SELECT * FROM dbo.users WHERE id = @id";
+        dbCommand.CommandText = "SELECT * FROM users WHERE id = @id";
 
         dbCommand.Parameters.Add(new SqliteParameter("@id", userId));
 
