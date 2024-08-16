@@ -12,6 +12,10 @@ If the method you are adding a value to has `isExpression` argument, set it to t
 
 ## DbCommandAdapter
 
+- I want to investigate what is wrong and why.
+
+Check the `CommandText` and `DbParameterCollection` properties of the `DbCommand`.
+
 - I can't get the id when I insert.
 
 The `InsertReturnAsync` method can only be used if id is `auto increment`.
