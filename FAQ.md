@@ -14,4 +14,4 @@ If the method you are adding a value to has `isExpression` argument, set it to t
 
 - I can't get the id when I insert.
 
-The `InsertReturnAsync' method can only be used if id is `auto increment`.
+The `InsertReturnAsync` method can only be used if id is `auto increment`.
