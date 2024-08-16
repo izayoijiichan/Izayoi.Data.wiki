@@ -7,6 +7,7 @@ using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using Izayoi.Data;
+using Izayoi.Data.Query;
 using Microsoft.Data.SqlClient;  // for SQL Server
 //using Microsoft.Data.Sqlite;   // for SQLite
 //using MySqlConnector;          // for MySQL
