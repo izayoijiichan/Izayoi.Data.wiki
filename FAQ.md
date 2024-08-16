@@ -36,3 +36,7 @@ The `InsertReturnAsync` method can only be used if id is `auto increment`.
   - In case of enum, also check the data type of the enum.
   - Do you assign the `[KEY]` attribute to the primary key?
   - Has the `NotMapped` attribute been assigned? (If it is attached, it will be excluded from mapping.)
+
+- I want to improve processing speed.
+
+Reuse the `DbDataMapper` object.
