@@ -34,3 +34,4 @@ The `InsertReturnAsync` method can only be used if id is `auto increment`.
   - Does the data size match?
   - Does `unsigned` match?
   - In case of enum, also check the data type of the enum.
+  - Has the `NotMapped` attribute been assigned?
