@@ -147,6 +147,7 @@ public class UserRepository
                 .AddWhere("id", "=", user.Id)
                 .AddSet("name", user.Name)
                 .AddSet("age", user.Age)
+                //.AddSet("age", null, DbType.Byte)
                 .AddSet("gender", user.Gender)
                 .AddSet("updated_at", DateTime.UtcNow);
 
