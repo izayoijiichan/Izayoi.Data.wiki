@@ -27,5 +27,5 @@ The `InsertReturnAsync` method can only be used if id is `auto increment`.
 
 Make sure that the data type of the database column matches the data type of the mapping class property.  
 Does the data size match?  
-Does "unsigned" match?  
+Does `unsigned` match?  
 In case of enum, also check the data type of the enum.
