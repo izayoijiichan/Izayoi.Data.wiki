@@ -24,7 +24,7 @@ If the method you are adding a value to has `isExpression` argument, set it to t
   - Does `unsigned` match?
   - In case of enum, also check the data type of the enum.
   - Do you assign the `[KEY]` attribute to the primary key?
-  - Has the `NotMapped` attribute been assigned? (If it is attached, it will be excluded from mapping.)
+  - Has the `[NotMapped]` attribute been assigned? (If it is attached, it will be excluded from mapping.)
 
 - I want to improve processing speed.
 
