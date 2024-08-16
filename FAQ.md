@@ -14,7 +14,8 @@ If the method you are adding a value to has `isExpression` argument, set it to t
 
 - I want to investigate what is wrong and why.
 
-Check the `CommandText` and `DbParameterCollection` properties of the `DbCommand`.
+Check the `CommandText` and `DbParameterCollection` properties of the `DbCommand`.  
+In this case, setting the `QueryOption`'s `EnableFormat` property to `true` will make the query easier to read.
 
 - I can't get the id when I insert.
 
