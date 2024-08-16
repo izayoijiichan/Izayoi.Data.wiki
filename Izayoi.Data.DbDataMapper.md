@@ -21,6 +21,13 @@ Object -> DbDataMapper
 |Name|Summary|
 |--|--|
 |DbDataMapper()|Initializes an instance of the DbDataMapper class.|
+|DbDataMapper(DbDataMapperOption option)|Initializes an instance of the DbDataMapper class with the specified option.|
+
+## Properties
+
+#### `Option` [DbDataMapperOption](Izayoi.Data.DbDataMapperOption)
+
+Gets the DB data mapper option.
 
 ## Methods
 
