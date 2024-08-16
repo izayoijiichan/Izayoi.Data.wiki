@@ -20,3 +20,12 @@ In this case, setting the `QueryOption`'s `EnableFormat` property to `true` will
 - I can't get the id when I insert.
 
 The `InsertReturnAsync` method can only be used if id is `auto increment`.
+
+## DbDataMapper
+
+- Mapping fails.
+
+Make sure that the data type of the database column matches the data type of the mapping class property.  
+Does the data size match?  
+Does "unsigned" match?  
+In case of enum, also check the data type of the enum.
