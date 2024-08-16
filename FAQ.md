@@ -46,4 +46,4 @@ The `InsertReturnAsync` method can only be used if id is `auto increment`.
 - Can it be used with other libraries?
 
 Can be used together.  
-It does not extend or override the original `DbCommand` or `DbDataReader` classes, so it is clean and can be used in conjunction with other libraries.
+It does not extend or override the original `DbConnection`, `DbCommand` or `DbDataReader` classes, so it is clean and can be used in conjunction with other libraries.
