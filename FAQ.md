@@ -10,17 +10,6 @@ This is especially necessary if you want to set the value to `null`.
 
 If the method you are adding a value to has `isExpression` argument, set it to true.
 
-## DbCommandAdapter
-
-- I want to investigate what is wrong and why.
-
-Check the `CommandText` and `DbParameterCollection` properties of the `DbCommand`.  
-In this case, setting the `QueryOption`'s `EnableFormat` property to `true` will make the query easier to read.
-
-- I can't get the id when I insert.
-
-The `InsertReturnAsync` method can only be used if id is `auto increment`.
-
 ## DbDataMapper
 
 - Mapping fails.
@@ -40,3 +29,21 @@ The `InsertReturnAsync` method can only be used if id is `auto increment`.
 - I want to improve processing speed.
 
 Reuse the `DbDataMapper` object.
+
+## DbCommandAdapter
+
+- I want to investigate what is wrong and why.
+
+Check the `CommandText` and `DbParameterCollection` properties of the `DbCommand`.  
+In this case, setting the `QueryOption`'s `EnableFormat` property to `true` will make the query easier to read.
+
+- I can't get the id when I insert.
+
+The `InsertReturnAsync` method can only be used if id is `auto increment`.
+
+## Other
+
+- Can it be used with other libraries?
+
+Can be used together.  
+It does not extend or override the original `DbCommand` or `DbDataReader` classes, so it is clean and can be used in conjunction with other libraries.
