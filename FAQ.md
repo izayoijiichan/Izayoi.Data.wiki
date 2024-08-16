@@ -25,10 +25,12 @@ The `InsertReturnAsync` method can only be used if id is `auto increment`.
 
 - Mapping fails.
 
-Is the property `public`?  
-Does the property have both `getter` and `setter`?  
-Do the column name (`[Column]` attribute or property name) match?  
-Make sure that the data type of the database column matches the data type of the mapping class property.  
-Does the data size match?  
-Does `unsigned` match?  
-In case of enum, also check the data type of the enum.
+  - Do the table name (`[Table]` attribute or class name) match?
+  - If the database has a schema, do the schema names match?
+  - Do the column name (`[Column]` attribute or property name) match?
+  - Is the property `public`?
+  - Does the property have both `getter` and `setter`?
+  - Make sure that the data type of the database column matches the data type of the mapping class property.
+  - Does the data size match?
+  - Does `unsigned` match?
+  - In case of enum, also check the data type of the enum.
