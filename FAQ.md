@@ -9,3 +9,9 @@ This is especially necessary if you want to set the value to `null`.
 - I want to prevent a specified value from being bound to the parameter.
 
 If the method you are adding a value to has `isExpression` argument, set it to true.
+
+## DbCommandAdapter
+
+- I can't get the id when I insert.
+
+The `InsertReturnAsync' method can only be used if id is `auto increment`.
