@@ -1,0 +1,11 @@
+## Query Builder
+
+- The DbType of the value is not what is expected.
+
+If the method you are adding values ​​to has a `dbType` argument, specify the correct DbType there.  
+This is especially necessary if you want to set the value to `null`.
+
+
+- I want to prevent a specified value from being bound to the parameter.
+
+If the method you are adding a value to has `isExpression` argument, set it to true.
