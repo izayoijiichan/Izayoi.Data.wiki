@@ -61,7 +61,7 @@ public class Example()
 
         dbCommand.CommandText = "SELECT * FROM users WHERE id = @id";
 
-        dbCommand.Parameters.Add(new SqliteParameter("@id", userId));
+        dbCommand.Parameters.Add(new SqlParameter("@id", System.Data.SqlDbType.Int) { Value = userId });
 
         using SqlDataReader dbDataReader = await dbCommand.ExecuteReaderAsync(cancellationToken);
 
