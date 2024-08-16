@@ -48,10 +48,10 @@ Gets the bind parameters.
 
 |Name|Returns|Summary|
 |--|--|--|
-|Build(in Delete delete)|bool|Builds the specified [delete](Izayoi.Data.Query.Delete).|
-|Build(in Insert insert)|bool|Builds the specified [insert](Izayoi.Data.Query.Insert).|
-|Build(in Select select)|bool|Builds the specified [select](Izayoi.Data.Query.Select).|
-|Build(in Update update)|bool|Builds the specified [update](Izayoi.Data.Query.Update).|
+|Build(in Delete delete)|bool|Builds the specified [delete](Izayoi.Data.Query.Delete) source.|
+|Build(in Insert insert)|bool|Builds the specified [insert](Izayoi.Data.Query.Insert) source.|
+|Build(in Select select)|bool|Builds the specified [select](Izayoi.Data.Query.Select) source.|
+|Build(in Update update)|bool|Builds the specified [update](Izayoi.Data.Query.Update) source.|
 |Clean()|bool|Clear the query and parameters.|
 |GetQuery()|string|Get the query.|
 |GetParameters()|[BindParameterCollection](Izayoi.Data.Query.BindParameterCollection)|Get the parameters.|
