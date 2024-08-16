@@ -24,3 +24,5 @@ Examples
   - [Insert](Example.QueryBuilder.Insert)
   - [Update](Example.QueryBuilder.Update)
   - [Delete](Example.QueryBuilder.Delete)
+
+[[FAQ]]
