@@ -31,6 +31,7 @@
 |--|--|--|
 |[DbCommandAdapter](Izayoi.Data.DbCommandAdapter)|Command|A DB command adapter.|
 |[DbDataMapper](Izayoi.Data.DbDataMapper)|Mapper|A DB data mapper.|
+|[DbDataMapperOption](Izayoi.Data.DbDataMapperOption)|Mapper|A DB data mapper option.|
 
 ### Izayoi.Data.Query
 
