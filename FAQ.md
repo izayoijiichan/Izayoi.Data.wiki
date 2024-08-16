@@ -35,4 +35,4 @@ The `InsertReturnAsync` method can only be used if id is `auto increment`.
   - Does `unsigned` match?
   - In case of enum, also check the data type of the enum.
   - Do you assign the `[KEY]` attribute to the primary key?
-  - Has the `NotMapped` attribute been assigned? (If it is given, it will be excluded from mapping.)
+  - Has the `NotMapped` attribute been assigned? (If it is attached, it will be excluded from mapping.)
