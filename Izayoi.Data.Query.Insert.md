@@ -29,7 +29,7 @@ Object -> Insert
 
 #### `Into` TableSource
 
-Insert clause
+INSERT clause
 
 #### `Values` Values
 
