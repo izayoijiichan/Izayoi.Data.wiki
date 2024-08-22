@@ -26,6 +26,6 @@ Examples
   - [Insert](Example.QueryBuilder.Insert)
   - [Update](Example.QueryBuilder.Update)
   - [Delete](Example.QueryBuilder.Delete)
-- [DbRepository](Example.DbRepositoryBase)
+- [DbRepository](Example.DbRepository)
 
 [[FAQ]]
