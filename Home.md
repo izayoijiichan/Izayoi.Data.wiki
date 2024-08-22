@@ -7,6 +7,7 @@
 |Izayoi.Data.DbCommandAdapter|[Izayoi.Data.DbCommandAdapter](https://www.nuget.org/packages/Izayoi.Data.DbCommandAdapter)|
 |Izayoi.Data.DbDataMapper|[Izayoi.Data.DbDataMapper](https://www.nuget.org/packages/Izayoi.Data.DbDataMapper)|
 |Izayoi.Data.Query|[Izayoi.Data.Query](https://www.nuget.org/packages/Izayoi.Data.Query)|
+|Izayoi.Data.Repository|[Izayoi.Data.Repository](https://www.nuget.org/packages/Izayoi.Data.Repository)|
 
 ## Assemblies
 
@@ -15,6 +16,7 @@
 |Izayoi.Data.DbCommandAdapter.dll|
 |Izayoi.Data.DbDataMapper.dll|
 |Izayoi.Data.Query.dll|
+|Izayoi.Data.Repository.dll|
 
 ## Namespaces
 
@@ -22,6 +24,7 @@
 |--|
 |Izayoi.Data|
 |Izayoi.Data.Query|
+|Izayoi.Data.Repository|
 
 ## Classes
 
@@ -45,6 +48,12 @@
 |[Delete](Izayoi.Data.Query.Delete)|DML|A delete source.|
 |[BindParameter](Izayoi.Data.Query.BindParameter)|Parameter|A bind paremeter.|
 |[BindParameterCollection](Izayoi.Data.Query.BindParameterCollection)|Parameter|List of the bind parameters.|
+
+### Izayoi.Data.Repository
+
+|Class|Cateogory|Remarks|
+|--|--|--|
+|[DbRepositoryBase](Izayoi.Data.Repository.DbRepositoryBase)|Repository|A DB repository base.|
 
 ## Available Databases
 
