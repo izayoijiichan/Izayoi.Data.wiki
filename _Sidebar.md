@@ -12,6 +12,8 @@
   - [Delete](Izayoi.Data.Query.Delete)
   - [BindParameter](Izayoi.Data.Query.BindParameter)
   - [BindParameterCollection](Izayoi.Data.Query.BindParameterCollection)
+- Izayoi.Data.Repository
+  - [DbRepositoryBase](Izayoi.Data.Repository.DbRepositoryBase)
 
 Examples
 - [Database](Example.Database)
