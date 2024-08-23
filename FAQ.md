@@ -1,5 +1,9 @@
 ## Query Builder
 
+- What should I do about SQL differences due to differences in RDB?
+
+Please specify `RdbKind` in `QueryOption`.
+
 - The DbType of the value is not what is expected.
 
 If the method you are adding values ​​to has a `dbType` argument, specify the correct DbType there.  
