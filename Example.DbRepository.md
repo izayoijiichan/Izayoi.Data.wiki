@@ -12,8 +12,8 @@
 
 ~~~csharp
 using Izayoi.Data;
-using Izayoi.Data.Repository;
 using Izayoi.Data.Query;
+using Izayoi.Data.Repository;
 
 public class UserRepository : DbRepositoryBase<User, int>
 {
