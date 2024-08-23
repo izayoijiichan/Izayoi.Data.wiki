@@ -49,13 +49,13 @@ Object -> DbRepositoryBase\<TData, TKey>
 |GetCommandTimeout(int queryType)|int|Get command timeout.|
 |SetCommandTimeout(int queryType, int timeout)|void|Set command timeout.|
 
-## Remarks
-
-This Base does not support transactions, so if you want to support transactions, create your own Base.
-
 ## Examples
 
 [[Example.DbRepository]]
+
+## Remarks
+
+This Base does not support transactions, so if you want to support transactions, create your own Base.
 
 ## Applies to
 
