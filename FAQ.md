@@ -47,6 +47,12 @@ The `InsertReturnAsync` method can only be used if id is `auto increment`.
 
 ## Other
 
+- I want to use it easily.
+
+Define a class that inherits from `DbRepositoryBase` and use it.
+
+See [example](https://github.com/izayoijiichan/Izayoi.Data.DbCommandAdapter/wiki/Example.DbRepository)
+
 - Can it be used with other libraries?
 
 Can be used together.  
