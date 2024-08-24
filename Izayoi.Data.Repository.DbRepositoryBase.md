@@ -10,7 +10,7 @@
 Represents a DB repository base.
 
 ~~~csharp
-public class DbRepositoryBase<TData, TKey>
+public abstract class DbRepositoryBase<TData, TKey>
 ~~~
 
 ### Type Parameters
