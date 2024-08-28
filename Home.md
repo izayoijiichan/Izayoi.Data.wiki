@@ -1,5 +1,7 @@
 # Izayoi.Data
 
+![](wiki/images/configuration_diagram.png)
+
 ## Installation
 
 |Package Name|Nuget|
