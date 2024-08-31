@@ -45,6 +45,8 @@ In this case, setting the `QueryOption`'s `EnableFormat` property to `true` will
 
 The `InsertReturnAsync` method can only be used if id is `auto increment`.
 
+To insert a `Guid`, use the `InsertAsync` method.
+
 ## Other
 
 - I want to use it easily.
