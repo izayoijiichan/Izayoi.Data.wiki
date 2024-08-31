@@ -325,6 +325,41 @@ public class PostRepository
 }
 ~~~
 
+~~~csharp
+public class ItemRepository
+{
+    // ...
+
+    public async Task<Item> AddItemAsync(string name, CancellationToken cancellationToken)
+    {
+        // CreateConnection -> CreateCommand -> Connection.Open
+
+        Guid itemId;
+
+        // version 4
+        {
+            itemId = Guid.NewGuid();
+        }
+        // version 7
+        {
+            itemId = UUIDNext.Uuid.NewDatabaseFriendly(UUIDNext.Database.SqlServer);
+        }
+
+        var item = new Item()
+        {
+            Id = itemId,
+            Name = name,
+            CreatedAt = DateTime.UtcNow,
+            UpdatedAt = DateTime.UtcNow,
+        };
+
+        int affectedRowCount = await dbCommandAdapter.InsertAsync(dbCommand, item, cancellationToken);
+
+        return item;
+    }
+}
+~~~
+
 ### Database
 
 [[Example.Database]]
