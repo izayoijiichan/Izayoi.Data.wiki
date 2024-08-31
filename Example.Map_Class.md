@@ -63,6 +63,24 @@ public class PostCount
     [Column("count")]
     public int Count { get; set; }
 }
+
+//[Table("items")]
+[Table("items", Schema = "dbo")]
+public class Item
+{
+    [Key]
+    [Column("id")]
+    public Guid Id { get; set; }
+
+    [Column("name")]
+    public string Name { get; set; } = string.Empty;
+
+    [Column("created_at")]
+    public DateTime CreatedAt { get; set; }
+
+    [Column("updated_at")]
+    public DateTime UpdatedAt { get; set; }
+}
 ~~~
 
 - If the `[Table]` attribute is not defined, the class name is used as the table name.
