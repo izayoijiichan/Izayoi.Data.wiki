@@ -33,10 +33,10 @@ Gets the DB data mapper option.
 
 |Name|Returns|Summary|
 |--|--|--|
-|ReadToObjectAsync\<T>(DbDataReader dbDataReader, CancellationToken cancellationToken)|Task<T?>|Gets the first record from the DB data reader's record set, sets the values ​​for the specified T class, and returns it.|
-|ReadToObjectsAsync\<T>(DbDataReader dbDataReader, CancellationToken cancellationToken)|Task<List\<T>>|Gets the records from the DB data reader's record set, sets the values ​​for the specified T class, and returns it.|
-|ExecuteQueryAsync\<T>(DbCommand dbCommand, CancellationToken cancellationToken)|Task<List\<T>>|Executes a DB command and returns the record set in an object.|
-|SelectAllAsync\<T>(DbCommand dbCommand, CancellationToken cancellationToken)|Task<List\<T>>|Executes a SELECT query and returns the record set in an object.|
+|ReadToObjectAsync\<T>(DbDataReader dbDataReader, CancellationToken cancellationToken)|Task\<T?>|Gets the first record from the DB data reader's record set, sets the values ​​for the specified T class, and returns it.|
+|ReadToObjectsAsync\<T>(DbDataReader dbDataReader, CancellationToken cancellationToken)|Task\<List\<T>>|Gets the records from the DB data reader's record set, sets the values ​​for the specified T class, and returns it.|
+|ExecuteQueryAsync\<T>(DbCommand dbCommand, CancellationToken cancellationToken)|Task\<List\<T>>|Executes a DB command and returns the record set in an object.|
+|SelectAllAsync\<T>(DbCommand dbCommand, CancellationToken cancellationToken)|Task\<List\<T>>|Executes a SELECT query and returns the record set in an object.|
 |GetColumnNameMapper(Type objectType)|PropertyMapper|Gets the column name mapper of the specified object type.|
 |GetSchemaAndTable(Type objectType)|(string schemaName, string tableName)|Gets the schema and table name of the specified object type.|
 |GetSchemaName(Type objectType)|string|Gets the schema name of the specified object type.|
