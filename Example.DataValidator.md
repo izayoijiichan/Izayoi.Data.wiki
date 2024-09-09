@@ -55,7 +55,7 @@ public class Example()
         // validationResult[1]
         //   ErrorMessage: "The field Name must be a string with a maximum length of 10."
         // validationResult[2]
-        //   .ErrorMessage: "The field Age must be between 0 and 200."
+        //   ErrorMessage: "The field Age must be between 0 and 200."
     }
 }
 ~~~
@@ -136,7 +136,7 @@ public class Example()
         // validationResult[1]
         //   ErrorMessage: "The field Username must be a string with a maximum length of 10."
         // validationResult[2]
-        //   .ErrorMessage: "The field Age must be between 0 and 200."
+        //   ErrorMessage: "The field Age must be between 0 and 200."
     }
 }
 ~~~
