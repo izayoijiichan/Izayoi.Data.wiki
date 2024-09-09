@@ -24,6 +24,8 @@ public class User
 }
 ~~~
 
+To create your own attribute, create a new class that inherits from `ValidationAttribute` class.
+
 #### Validation
 
 ~~~csharp
@@ -102,8 +104,6 @@ public class User
     public byte? Age { get; set; }
 }
 ~~~
-
-To create your own attribute, create a new class that inherits from `ValidationAttribute` class.
 
 #### Validation (Resource)
 
