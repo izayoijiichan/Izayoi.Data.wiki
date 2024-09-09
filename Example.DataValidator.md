@@ -62,6 +62,8 @@ public class Example()
 
 ### Localization
 
+Supports defined CultureInfo.
+
 #### Resoureces
 
 DataAnnotations.resx
