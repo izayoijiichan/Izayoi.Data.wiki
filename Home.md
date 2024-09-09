@@ -10,6 +10,7 @@
 |Izayoi.Data.DbDataMapper|[Izayoi.Data.DbDataMapper](https://www.nuget.org/packages/Izayoi.Data.DbDataMapper)|
 |Izayoi.Data.Query|[Izayoi.Data.Query](https://www.nuget.org/packages/Izayoi.Data.Query)|
 |Izayoi.Data.Repository|[Izayoi.Data.Repository](https://www.nuget.org/packages/Izayoi.Data.Repository)|
+|Izayoi.Data.Validation|[Izayoi.Data.Repository](https://www.nuget.org/packages/Izayoi.Data.Validation)|
 
 ## Assemblies
 
@@ -19,6 +20,7 @@
 |Izayoi.Data.DbDataMapper.dll|
 |Izayoi.Data.Query.dll|
 |Izayoi.Data.Repository.dll|
+|Izayoi.Data.Validation.dll|
 
 ## Namespaces
 
@@ -27,6 +29,7 @@
 |Izayoi.Data|
 |Izayoi.Data.Query|
 |Izayoi.Data.Repository|
+|Izayoi.Data.Validation|
 
 ## Classes
 
@@ -56,6 +59,13 @@
 |Class|Cateogory|Remarks|
 |--|--|--|
 |[DbRepositoryBase](Izayoi.Data.Repository.DbRepositoryBase)|Repository|A DB repository base.|
+
+### Izayoi.Data.Validation
+
+|Class|Cateogory|Remarks|
+|--|--|--|
+|[DataValidator](Izayoi.Data.Validation.DataValidator)|Validation|A data validator.|
+|[ValidationError](Izayoi.Data.Validation.ValidationError)|Validation|A validation error.|
 
 ## Available Databases
 
