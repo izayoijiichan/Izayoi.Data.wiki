@@ -26,13 +26,13 @@ Object -> DataValidator
 
 |Name|Returns|Summary|
 |--|--|--|
-|TryValidateErrors(in object instance, out List<ValidationError> validationErrors)|bool|Attempts to validate the property values of the specified instance.|
-|TryValidateErrorsRef(in object instance, ref List<ValidationError> validationErrors)|bool|Attempts to validate the property values of the specified instance.|
-|TryValidateErrorsRef(in object instance, in bool breakOnFirstPropertyError, in bool breakOnPerFirstPropertyError, ref List<ValidationError> validationErrors)|bool|Attempts to validate the property values of the specified instance.|
-|TryValidateResults(in object instance, out List<ValidationResult> validationResults)|bool|Attempts to validate the property values of the specified instance.|
-|TryValidateResultsRef(in object instance, ref List<ValidationResult> validationResults)|bool|Attempts to validate the property values of the specified instance.|
-|TryValidateResultsRef(in object instance, in bool breakOnFirstPropertyError, in bool breakOnPerFirstPropertyError, ref List<ValidationResult> validationResults)|bool|Attempts to validate the property values of the specified instance.|
-|ValidateErrors(in object instance, in bool breakOnFirstPropertyError = false, in bool breakOnPerFirstPropertyError = false)|List\<ValidationError>|Validates the property values of the specified instance.|
+|TryValidateErrors(in object instance, out List\<[ValidationError](Izayoi.Data.Validation.ValidationError)> validationErrors)|bool|Attempts to validate the property values of the specified instance.|
+|TryValidateErrorsRef(in object instance, ref List\<[ValidationError](Izayoi.Data.Validation.ValidationError)> validationErrors)|bool|Attempts to validate the property values of the specified instance.|
+|TryValidateErrorsRef(in object instance, in bool breakOnFirstPropertyError, in bool breakOnPerFirstPropertyError, ref List\<[ValidationError](Izayoi.Data.Validation.ValidationError)> validationErrors)|bool|Attempts to validate the property values of the specified instance.|
+|TryValidateResults(in object instance, out List\<ValidationResult> validationResults)|bool|Attempts to validate the property values of the specified instance.|
+|TryValidateResultsRef(in object instance, ref List\<ValidationResult> validationResults)|bool|Attempts to validate the property values of the specified instance.|
+|TryValidateResultsRef(in object instance, in bool breakOnFirstPropertyError, in bool breakOnPerFirstPropertyError, ref List\<ValidationResult> validationResults)|bool|Attempts to validate the property values of the specified instance.|
+|ValidateErrors(in object instance, in bool breakOnFirstPropertyError = false, in bool breakOnPerFirstPropertyError = false)|List\<[ValidationError](Izayoi.Data.Validation.ValidationError)>|Validates the property values of the specified instance.|
 |ValidateResults(in object instance, in bool breakOnFirstPropertyError = false, in bool breakOnPerFirstPropertyError = false)|List\<ValidationResult>|Validates the property values of the specified instance.|
 
 ## Remarks
