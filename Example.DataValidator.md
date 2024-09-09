@@ -35,7 +35,7 @@ using System.ComponentModel.DataAnnotations;
 
 public class Example()
 {
-    private readonly IDataValidator dataValidator = new DataValidator();;
+    private readonly IDataValidator dataValidator = new DataValidator();
 
     public void Method()
     {
