@@ -10,7 +10,7 @@
 |Izayoi.Data.DbDataMapper|[Izayoi.Data.DbDataMapper](https://www.nuget.org/packages/Izayoi.Data.DbDataMapper)|
 |Izayoi.Data.Query|[Izayoi.Data.Query](https://www.nuget.org/packages/Izayoi.Data.Query)|
 |Izayoi.Data.Repository|[Izayoi.Data.Repository](https://www.nuget.org/packages/Izayoi.Data.Repository)|
-|Izayoi.Data.Validation|[Izayoi.Data.Repository](https://www.nuget.org/packages/Izayoi.Data.Validation)|
+|Izayoi.Data.Validation|[Izayoi.Data.Validation](https://www.nuget.org/packages/Izayoi.Data.Validation)|
 
 ## Assemblies
 
