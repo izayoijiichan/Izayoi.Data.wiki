@@ -14,6 +14,9 @@
   - [BindParameterCollection](Izayoi.Data.Query.BindParameterCollection)
 - Izayoi.Data.Repository
   - [DbRepositoryBase](Izayoi.Data.Repository.DbRepositoryBase)
+- Izayoi.Data.Validation
+  - [DataValidator](Izayoi.Data.Validation.DataValidator)
+  - [ValidationError](Izayoi.Data.Validation.ValidationError)
 
 Examples
 - [Database](Example.Database)
@@ -27,5 +30,6 @@ Examples
   - [Update](Example.QueryBuilder.Update)
   - [Delete](Example.QueryBuilder.Delete)
 - [DbRepository](Example.DbRepository)
+- [DataValidator](Example.DataValidator)
 
 [[FAQ]]
