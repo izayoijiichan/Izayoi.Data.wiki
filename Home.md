@@ -91,7 +91,7 @@
 
 ### Izayoi.Data.TimestampedObjects
 
-|Class|Cateogory|Remarks|
+|Class / Structure|Cateogory|Remarks|
 |--|--|--|
 |[ComparableTimestampedStruct&lt;TValue&gt;](Izayoi.Data.TimestampedObjects.ComparableTimestampedStruct)|comparable|A comparable timestamped structure that can be assigned comparable structure.|
 |[ComparableTimestampedClass&lt;TValue&gt;](Izayoi.Data.TimestampedObjects.ComparableTimestampedClass)|comparable|A comparable timestamped class that can be assigned comparable class.|
