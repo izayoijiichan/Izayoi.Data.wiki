@@ -11,6 +11,10 @@
   - [ComparableStructPack‐3](Izayoi.Data.Packs.ComparableStructPack‐3)
   - [ComparableStructPack‐4](Izayoi.Data.Packs.ComparableStructPack‐4)
   - [ComparableStructPack‐5](Izayoi.Data.Packs.ComparableStructPack‐5)
+  - [UncomparableStructPack‐2](Izayoi.Data.Packs.UncomparableStructPack‐2)
+  - [UncomparableStructPack‐3](Izayoi.Data.Packs.UncomparableStructPack‐3)
+  - [UncomparableStructPack‐4](Izayoi.Data.Packs.UncomparableStructPack‐4)
+  - [UncomparableStructPack‐5](Izayoi.Data.Packs.UncomparableStructPack‐5)
 - Izayoi.Data.Query
   - [QueryOption](Izayoi.Data.Query.QueryOption)
   - [QueryBuilder](Izayoi.Data.Query.QueryBuilder)
