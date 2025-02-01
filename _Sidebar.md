@@ -68,6 +68,7 @@ Examples
   - [TimestampedString](Example.TimestampedString)
   - [UncomparableTimestampedStruct](Example.UncomparableTimestampedStruct)
   - [UncomparableTimestampedClass](Example.UncomparableTimestampedClass)
+  - [UncomparableTimestampedObject](Example.UncomparableTimestampedObject)
 - [DataValidator](Example.DataValidator)
 
 [[FAQ]]
