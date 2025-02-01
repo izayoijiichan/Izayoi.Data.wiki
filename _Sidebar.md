@@ -45,7 +45,7 @@ Examples
 - Comparable
   - [ComparableEnum](Example.ComparableEnum)
   - [ComparableNullable](Example.ComparableNullable)
-- Pack
+- Packs
   - [ComparableStructPack-2](Example.ComparableStructPack%E2%80%902)
   - [ComparableStructPack-3](Example.ComparableStructPack%E2%80%903)
   - [ComparableStructPack-4](Example.ComparableStructPack%E2%80%904)
@@ -54,6 +54,12 @@ Examples
   - [UncomparableStructPack-3](Example.UncomparableStructPack%E2%80%903)
   - [UncomparableStructPack-4](Example.UncomparableStructPack%E2%80%904)
   - [UncomparableStructPack-5](Example.UncomparableStructPack%E2%80%905)
+- Timestamped Objects
+  - [ComparableTimestampedStruct](Example.ComparableTimestampedStruct)
+  - [ComparableTimestampedClass](Example.ComparableTimestampedClass)
+  - [TimestampedString](Example.TimestampedString)
+  - [UncomparableTimestampedStruct](Example.UncomparableTimestampedStruct)
+  - [UncomparableTimestampedClass](Example.UncomparableTimestampedClass)
 - [DataValidator](Example.DataValidator)
 
 [[FAQ]]
