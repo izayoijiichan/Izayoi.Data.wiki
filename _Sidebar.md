@@ -42,6 +42,9 @@ Examples
   - [Update](Example.QueryBuilder.Update)
   - [Delete](Example.QueryBuilder.Delete)
 - [DbRepository](Example.DbRepository)
+- Comparable
+  - [ComparableEnum](Example.ComparableEnum)
+  - [ComparableNullable](Example.ComparableNullable)
 - [DataValidator](Example.DataValidator)
 
 [[FAQ]]
