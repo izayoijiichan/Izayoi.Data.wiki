@@ -43,5 +43,5 @@ Reuse a `DataValidator` object whenever possible.
 
 |Product|Versions|
 |--|--|
-|.NET|8|
+|.NET|8, 9|
 |.NET Standard|2.0, 2.1|
