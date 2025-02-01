@@ -61,4 +61,4 @@ This Base does not support transactions, so if you want to support transactions,
 
 |Product|Versions|
 |--|--|
-|.NET|8|
+|.NET|8, 9|
