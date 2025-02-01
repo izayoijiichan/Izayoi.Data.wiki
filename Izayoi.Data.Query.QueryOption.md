@@ -74,5 +74,5 @@ The default value is false.
 
 |Product|Versions|
 |--|--|
-|.NET|8|
+|.NET|8, 9|
 
