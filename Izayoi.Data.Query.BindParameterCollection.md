@@ -91,4 +91,4 @@ Specifies the Object to be used to synchronize access to the collection.
 
 |Product|Versions|
 |--|--|
-|.NET|8|
+|.NET|8, 9|
