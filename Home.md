@@ -110,6 +110,8 @@
 
 ## Available Databases
 
+for Izayoi.Data.Query
+
 A Database with a package that implements classes that inherit from the `DbCommand` and `DbDataReader` classes.
 
 |Database|NuGet|GitHub|Project|
@@ -118,3 +120,20 @@ A Database with a package that implements classes that inherit from the `DbComma
 |PostgreSQL|[Npgsql](https://www.nuget.org/packages/Npgsql/)|[Npgsql](https://github.com/npgsql/npgsql)|[Npgsql](https://www.npgsql.org/)|
 |SQL Server|[Microsoft.Data.Sqlclient](https://www.nuget.org/packages/Microsoft.Data.Sqlclient/)|-|-|
 |SQLite|[Microsoft.Data.Sqlite](https://www.nuget.org/packages/Microsoft.Data.Sqlite)|-|-|
+
+## Unity
+
+`manifest.json`
+
+~~~json
+{
+  "dependencies": {
+    "com.izayoi.data.comparable": "https://github.com/izayoijiichan/Izayoi.Data.git?path=Izayoi.Data.Comparable",
+    "com.izayoi.data.packs": "https://github.com/izayoijiichan/Izayoi.Data.git?path=Izayoi.Data.Packs",
+    "com.izayoi.data.timestampedobjects": "https://github.com/izayoijiichan/Izayoi.Data.git?path=Izayoi.Data.TimestampedObjects",
+    "com.izayoi.data.validation": "https://github.com/izayoijiichan/Izayoi.Data.git?path=Izayoi.Data.Validation",
+    "org.nuget.microsoft.bcl.hashcode": "6.0.0",
+    "org.nuget.system.componentmodel.annotations": "4.4.0"
+  }
+}
+~~~
