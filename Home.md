@@ -97,7 +97,7 @@
 |[ComparableTimestampedClass&lt;TValue&gt;](Izayoi.Data.TimestampedObjects.ComparableTimestampedClass)|comparable|A comparable timestamped class that can be assigned comparable class.|
 |[ComparableTimestampedObject&lt;TValue&gt;](Izayoi.Data.TimestampedObjects.ComparableTimestampedObject)|comparable|A comparable timestamped class that can be assigned comparable object.|
 |[TimestampedString](Izayoi.Data.TimestampedObjects.TimestampedString)|comparable|A timestamped string.|
-|[UncomparableTimestampedStruct&lt;TValue&gt;](Izayoi.Data.TimestampedObjects.UncomparableTimestampedStruct|uncomparable|A uncomparable timestamped structure that can be assigned uncomparable structure.|
+|[UncomparableTimestampedStruct&lt;TValue&gt;](Izayoi.Data.TimestampedObjects.UncomparableTimestampedStruct)|uncomparable|A uncomparable timestamped structure that can be assigned uncomparable structure.|
 |[UncomparableTimestampedClass&lt;TValue&gt;](Izayoi.Data.TimestampedObjects.UncomparableTimestampedClass)|uncomparable|A uncomparable timestamped class that can be assigned uncomparable class.|
 |[UncomparableTimestampedObject&lt;TValue&gt;](Izayoi.Data.TimestampedObjects.UncomparableTimestampedObject)|uncomparable|A uncomparable timestamped class that can be assigned uncomparable object.|
 
