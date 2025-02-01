@@ -6,6 +6,9 @@
 - Izayoi.Data.Comparable
   - [ComparableEnum](Izayoi.Data.Comparable.ComparableEnum)
   - [ComparableNullable](Izayoi.Data.Comparable.ComparableNullable)
+- Izayoi.Data.Packs
+  - [ComparableStructPack‐2](Izayoi.Data.Packs.ComparableStructPack‐2)
+
 - Izayoi.Data.Query
   - [QueryOption](Izayoi.Data.Query.QueryOption)
   - [QueryBuilder](Izayoi.Data.Query.QueryBuilder)
