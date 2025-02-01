@@ -71,7 +71,7 @@
 
 ### Izayoi.Data.Comparable
 
-|Structure|Cateogory|Remarks|
+|Class / Structure|Cateogory|Remarks|
 |--|--|--|
 |[ComparableEnum&lt;TEnum&gt;](Izayoi.Data.Comparable.ComparableEnum)|Enum|A comparable enumulation.|
 |[ComparableNullable&lt;TValue&gt;](Izayoi.Data.Comparable.ComparableNullable)|Nullable|A comparable nullable value.|
