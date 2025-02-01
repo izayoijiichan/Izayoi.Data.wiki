@@ -46,14 +46,14 @@ Examples
   - [ComparableEnum](Example.ComparableEnum)
   - [ComparableNullable](Example.ComparableNullable)
 - Pack
-  - [ComparableStructPack-2](Example.ComparableStructPack-2)
-  - [ComparableStructPack-3](Example.ComparableStructPack-3)
-  - [ComparableStructPack-4](Example.ComparableStructPack-4)
-  - [ComparableStructPack-5](Example.ComparableStructPack-5)
-  - [UncomparableStructPack-2](Example.UncomparableStructPack-2)
-  - [UncomparableStructPack-3](Example.UncomparableStructPack-3)
-  - [UncomparableStructPack-4](Example.UncomparableStructPack-4)
-  - [UncomparableStructPack-5](Example.UncomparableStructPack-5)
+  - [ComparableStructPack-2](Example.ComparableStructPack%E2%80%902)
+  - [ComparableStructPack-3](Example.ComparableStructPack%E2%80%903)
+  - [ComparableStructPack-4](Example.ComparableStructPack%E2%80%904)
+  - [ComparableStructPack-5](Example.ComparableStructPack%E2%80%905)
+  - [UncomparableStructPack-2](Example.UncomparableStructPack%E2%80%902)
+  - [UncomparableStructPack-3](Example.UncomparableStructPack%E2%80%903)
+  - [UncomparableStructPack-4](Example.UncomparableStructPack%E2%80%904)
+  - [UncomparableStructPack-5](Example.UncomparableStructPack%E2%80%905)
 - [DataValidator](Example.DataValidator)
 
 [[FAQ]]
