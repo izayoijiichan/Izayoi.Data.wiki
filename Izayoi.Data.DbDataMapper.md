@@ -56,4 +56,4 @@ Reuse a `DbDataMapper` object whenever possible.
 
 |Product|Versions|
 |--|--|
-|.NET|8|
+|.NET|8, 9|
