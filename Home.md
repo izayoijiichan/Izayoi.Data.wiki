@@ -6,20 +6,26 @@
 
 |Package Name|NuGet|
 |--|--|
+|Izayoi.Data.Comparable|[Izayoi.Data.Comparable](https://www.nuget.org/packages/Izayoi.Data.Comparable)|
 |Izayoi.Data.DbCommandAdapter|[Izayoi.Data.DbCommandAdapter](https://www.nuget.org/packages/Izayoi.Data.DbCommandAdapter)|
 |Izayoi.Data.DbDataMapper|[Izayoi.Data.DbDataMapper](https://www.nuget.org/packages/Izayoi.Data.DbDataMapper)|
+|Izayoi.Data.Packs|[Izayoi.Data.Packs](https://www.nuget.org/packages/Izayoi.Data.Packs)|
 |Izayoi.Data.Query|[Izayoi.Data.Query](https://www.nuget.org/packages/Izayoi.Data.Query)|
 |Izayoi.Data.Repository|[Izayoi.Data.Repository](https://www.nuget.org/packages/Izayoi.Data.Repository)|
+|Izayoi.Data.TimestampedObjects|[Izayoi.Data.TimestampedObjects](https://www.nuget.org/packages/Izayoi.Data.TimestampedObjects)|
 |Izayoi.Data.Validation|[Izayoi.Data.Validation](https://www.nuget.org/packages/Izayoi.Data.Validation)|
 
 ## Assemblies
 
 |Assembly|
 |--|
+|Izayoi.Data.Comparable.dll|
 |Izayoi.Data.DbCommandAdapter.dll|
 |Izayoi.Data.DbDataMapper.dll|
+|Izayoi.Data.Packs.dll|
 |Izayoi.Data.Query.dll|
 |Izayoi.Data.Repository.dll|
+|Izayoi.Data.TimestampedObjects.dll|
 |Izayoi.Data.Validation.dll|
 
 ## Namespaces
@@ -27,8 +33,11 @@
 |Namespace|
 |--|
 |Izayoi.Data|
+|Izayoi.Data.Comparable|
 |Izayoi.Data.Query|
+|Izayoi.Data.Packs|
 |Izayoi.Data.Repository|
+|Izayoi.Data.TimestampedObjects|
 |Izayoi.Data.Validation|
 
 ## Classes
@@ -59,6 +68,38 @@
 |Class|Cateogory|Remarks|
 |--|--|--|
 |[DbRepositoryBase](Izayoi.Data.Repository.DbRepositoryBase)|Repository|A DB repository base.|
+
+### Izayoi.Data.Comparable
+
+|Structure|Cateogory|Remarks|
+|--|--|--|
+|[ComparableEnum&lt;TEnum&gt;](Izayoi.Data.Comparable.ComparableEnum)|Enum|A comparable enumulation.|
+|[ComparableNullable&lt;TValue&gt;](Izayoi.Data.Comparable.ComparableNullable)|Nullable|A comparable nullable value.|
+
+### Izayoi.Data.Packs
+
+|Structure|Cateogory|Remarks|
+|--|--|--|
+|[ComparableStructPack&lt;TValue1, TValue2&gt;](Izayoi.Data.Packs.ComparableStructPack%E2%80%902)|comparable|A comparable struct pack.|
+|[ComparableStructPack&lt;TValue1, TValue2, TValue3&gt;](Izayoi.Data.Packs.ComparableStructPack%E2%80%903)|comparable|A comparable struct pack.|
+|[ComparableStructPack&lt;TValue1, TValue2, TValue3, TValue4&gt;](Izayoi.Data.Packs.ComparableStructPack%E2%80%904)|comparable|A comparable struct pack.|
+|[ComparableStructPack&lt;TValue1, TValue2, TValue3, TValue4, TValue5&gt;](Izayoi.Data.Packs.ComparableStructPack%E2%80%905)|comparable|A comparable struct pack.|
+|[UncomparableStructPack&lt;TValue1, TValue2&gt;](Izayoi.Data.Packs.UncomparableStructPack%E2%80%902)|uncomarable|A uncomparable struct pack.|
+|[UncomparableStructPack&lt;TValue1, TValue2, TValue3&gt;](Izayoi.Data.Packs.UncomparableStructPack%E2%80%903)|uncomarable|A uncomparable struct pack.|
+|[UncomparableStructPack&lt;TValue1, TValue2, TValue3, TValue4&gt;](Izayoi.Data.Packs.UncomparableStructPack%E2%80%904)|uncomarable|A uncomparable struct pack.|
+|[UncomparableStructPack&lt;TValue1, TValue2, TValue3, TValue4, TValue5&gt;](Izayoi.Data.Packs.UncomparableStructPack%E2%80%905)|uncomarable|A uncomparable struct pack.|
+
+### Izayoi.Data.TimestampedObjects
+
+|Class|Cateogory|Remarks|
+|--|--|--|
+|[ComparableTimestampedStruct&lt;TValue&gt;](Izayoi.Data.TimestampedObjects.ComparableTimestampedStruct)|comparable|A comparable timestamped structure that can be assigned comparable structure.|
+|[ComparableTimestampedClass&lt;TValue&gt;](Izayoi.Data.TimestampedObjects.ComparableTimestampedClass)|comparable|A comparable timestamped class that can be assigned comparable class.|
+|[ComparableTimestampedObject&lt;TValue&gt;](Izayoi.Data.TimestampedObjects.ComparableTimestampedObject)|comparable|A comparable timestamped class that can be assigned comparable object.|
+|[TimestampedString](Izayoi.Data.TimestampedObjects.TimestampedString)|comparable|A timestamped string.|
+|[UncomparableTimestampedStruct&lt;TValue&gt;](Izayoi.Data.TimestampedObjects.UncomparableTimestampedStruct|uncomparable|A uncomparable timestamped structure that can be assigned uncomparable structure.|
+|[UncomparableTimestampedClass&lt;TValue&gt;](Izayoi.Data.TimestampedObjects.UncomparableTimestampedClass)|uncomparable|A uncomparable timestamped class that can be assigned uncomparable class.|
+|[UncomparableTimestampedObject&lt;TValue&gt;](Izayoi.Data.TimestampedObjects.UncomparableTimestampedObject)|uncomparable|A uncomparable timestamped class that can be assigned uncomparable object.|
 
 ### Izayoi.Data.Validation
 
