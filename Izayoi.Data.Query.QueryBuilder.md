@@ -67,4 +67,4 @@ Gets the bind parameters.
 
 |Product|Versions|
 |--|--|
-|.NET|8|
+|.NET|8, 9|
