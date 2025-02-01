@@ -85,4 +85,4 @@ Gets or sets the value of the parameter.
 
 |Product|Versions|
 |--|--|
-|.NET|8|
+|.NET|8, 9|
