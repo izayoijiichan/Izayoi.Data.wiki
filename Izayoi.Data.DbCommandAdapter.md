@@ -97,4 +97,4 @@ A `DbCommandAdapter` object can be reused. (Recommend)
 
 |Product|Versions|
 |--|--|
-|.NET|8|
+|.NET|8, 9|
