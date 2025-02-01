@@ -26,6 +26,14 @@
   - [UncomparableStructPack‐3](Izayoi.Data.Packs.UncomparableStructPack‐3)
   - [UncomparableStructPack‐4](Izayoi.Data.Packs.UncomparableStructPack‐4)
   - [UncomparableStructPack‐5](Izayoi.Data.Packs.UncomparableStructPack‐5)
+- Izayoi.Data.TimestampedObjects
+  - [ComparableTimestampedStruct](Izayoi.Data.TimestampedObjects.ComparableTimestampedStruct)
+  - [ComparableTimestampedClass](Izayoi.Data.TimestampedObjects.ComparableTimestampedClass)
+  - [ComparableTimestampedObject](Izayoi.Data.TimestampedObjects.ComparableTimestampedObject)
+  - [TimestampedString](Izayoi.Data.TimestampedObjects.TimestampedString)
+  - [UncomparableTimestampedStruct](Izayoi.Data.TimestampedObjects.UncomparableTimestampedStruct)
+  - [UncomparableTimestampedClass](Izayoi.Data.TimestampedObjects.UncomparableTimestampedClass)
+  - [UncomparableTimestampedObject](Izayoi.Data.TimestampedObjects.UncomparableTimestampedObject)
 - Izayoi.Data.Validation
   - [DataValidator](Izayoi.Data.Validation.DataValidator)
   - [ValidationError](Izayoi.Data.Validation.ValidationError)
