@@ -3,6 +3,17 @@
   - [DbCommandAdapter](Izayoi.Data.DbCommandAdapter)
   - [DbDataMapper](Izayoi.Data.DbDataMapper)
   - [DbDataMapperOption](Izayoi.Data.DbDataMapperOption)
+- Izayoi.Data.Query
+  - [QueryOption](Izayoi.Data.Query.QueryOption)
+  - [QueryBuilder](Izayoi.Data.Query.QueryBuilder)
+  - [Select](Izayoi.Data.Query.Select)
+  - [Insert](Izayoi.Data.Query.Insert)
+  - [Update](Izayoi.Data.Query.Update)
+  - [Delete](Izayoi.Data.Query.Delete)
+  - [BindParameter](Izayoi.Data.Query.BindParameter)
+  - [BindParameterCollection](Izayoi.Data.Query.BindParameterCollection)
+- Izayoi.Data.Repository
+  - [DbRepositoryBase](Izayoi.Data.Repository.DbRepositoryBase)
 - Izayoi.Data.Comparable
   - [ComparableEnum](Izayoi.Data.Comparable.ComparableEnum)
   - [ComparableNullable](Izayoi.Data.Comparable.ComparableNullable)
@@ -15,17 +26,6 @@
   - [UncomparableStructPack‐3](Izayoi.Data.Packs.UncomparableStructPack‐3)
   - [UncomparableStructPack‐4](Izayoi.Data.Packs.UncomparableStructPack‐4)
   - [UncomparableStructPack‐5](Izayoi.Data.Packs.UncomparableStructPack‐5)
-- Izayoi.Data.Query
-  - [QueryOption](Izayoi.Data.Query.QueryOption)
-  - [QueryBuilder](Izayoi.Data.Query.QueryBuilder)
-  - [Select](Izayoi.Data.Query.Select)
-  - [Insert](Izayoi.Data.Query.Insert)
-  - [Update](Izayoi.Data.Query.Update)
-  - [Delete](Izayoi.Data.Query.Delete)
-  - [BindParameter](Izayoi.Data.Query.BindParameter)
-  - [BindParameterCollection](Izayoi.Data.Query.BindParameterCollection)
-- Izayoi.Data.Repository
-  - [DbRepositoryBase](Izayoi.Data.Repository.DbRepositoryBase)
 - Izayoi.Data.Validation
   - [DataValidator](Izayoi.Data.Validation.DataValidator)
   - [ValidationError](Izayoi.Data.Validation.ValidationError)
