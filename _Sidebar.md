@@ -45,6 +45,15 @@ Examples
 - Comparable
   - [ComparableEnum](Example.ComparableEnum)
   - [ComparableNullable](Example.ComparableNullable)
+- Pack
+  - [ComparableStructPack-2](Example.ComparableStructPack-2)
+  - [ComparableStructPack-3](Example.ComparableStructPack-3)
+  - [ComparableStructPack-4](Example.ComparableStructPack-4)
+  - [ComparableStructPack-5](Example.ComparableStructPack-5)
+  - [UncomparableStructPack-2](Example.UncomparableStructPack-2)
+  - [UncomparableStructPack-3](Example.UncomparableStructPack-3)
+  - [UncomparableStructPack-4](Example.UncomparableStructPack-4)
+  - [UncomparableStructPack-5](Example.UncomparableStructPack-5)
 - [DataValidator](Example.DataValidator)
 
 [[FAQ]]
