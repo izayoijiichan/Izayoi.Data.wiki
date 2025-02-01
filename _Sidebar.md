@@ -3,6 +3,9 @@
   - [DbCommandAdapter](Izayoi.Data.DbCommandAdapter)
   - [DbDataMapper](Izayoi.Data.DbDataMapper)
   - [DbDataMapperOption](Izayoi.Data.DbDataMapperOption)
+- Izayoi.Data.Comparable
+  - [ComparableEnum](Izayoi.Data.Comparable.ComparableEnum)
+  - [ComparableNullable](Izayoi.Data.Comparable.ComparableNullable)
 - Izayoi.Data.Query
   - [QueryOption](Izayoi.Data.Query.QueryOption)
   - [QueryBuilder](Izayoi.Data.Query.QueryBuilder)
