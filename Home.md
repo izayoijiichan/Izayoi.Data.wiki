@@ -1,7 +1,5 @@
 # Izayoi.Data
 
-![](wiki/images/configuration_diagram.png)
-
 ## Installation
 
 |Package Name|NuGet|
@@ -108,19 +106,6 @@
 |[DataValidator](Izayoi.Data.Validation.DataValidator)|Validation|A data validator.|
 |[ValidationError](Izayoi.Data.Validation.ValidationError)|Validation|A validation error.|
 
-## Available Databases
-
-for Izayoi.Data.Query
-
-A Database with a package that implements classes that inherit from the `DbCommand` and `DbDataReader` classes.
-
-|Database|NuGet|GitHub|Project|
-|--|--|--|--|
-|MySQL|[MySqlConnector](https://www.nuget.org/packages/MySqlConnector/)|[MySqlConnector](https://github.com/mysql-net/MySqlConnector)|[mysqlconnector.net](https://mysqlconnector.net/)|
-|PostgreSQL|[Npgsql](https://www.nuget.org/packages/Npgsql/)|[Npgsql](https://github.com/npgsql/npgsql)|[Npgsql](https://www.npgsql.org/)|
-|SQL Server|[Microsoft.Data.Sqlclient](https://www.nuget.org/packages/Microsoft.Data.Sqlclient/)|-|-|
-|SQLite|[Microsoft.Data.Sqlite](https://www.nuget.org/packages/Microsoft.Data.Sqlite)|-|-|
-
 ## Unity
 
 `manifest.json`
@@ -137,6 +122,23 @@ A Database with a package that implements classes that inherit from the `DbComma
   }
 }
 ~~~
+
+## Available Databases
+
+for Izayoi.Data.Query
+
+A Database with a package that implements classes that inherit from the `DbCommand` and `DbDataReader` classes.
+
+|Database|NuGet|GitHub|Project|
+|--|--|--|--|
+|MySQL|[MySqlConnector](https://www.nuget.org/packages/MySqlConnector/)|[MySqlConnector](https://github.com/mysql-net/MySqlConnector)|[mysqlconnector.net](https://mysqlconnector.net/)|
+|PostgreSQL|[Npgsql](https://www.nuget.org/packages/Npgsql/)|[Npgsql](https://github.com/npgsql/npgsql)|[Npgsql](https://www.npgsql.org/)|
+|SQL Server|[Microsoft.Data.Sqlclient](https://www.nuget.org/packages/Microsoft.Data.Sqlclient/)|-|-|
+|SQLite|[Microsoft.Data.Sqlite](https://www.nuget.org/packages/Microsoft.Data.Sqlite)|-|-|
+
+## DbCommandAdapter, DbDataMapper
+
+![](wiki/images/configuration_diagram.png)
 
 ## FAQ
 
