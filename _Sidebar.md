@@ -71,5 +71,6 @@ Examples
   - [UncomparableTimestampedObject](Example.UncomparableTimestampedObject)
 - [DataValidator](Example.DataValidator)
 
-[[FAQ]]
+FAQ
+- [DB](FAQ.DB)
 - [Timestamped Objects](FAQ.TimestampedObjects)
