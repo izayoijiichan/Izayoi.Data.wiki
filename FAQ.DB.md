@@ -55,6 +55,8 @@ Define a class that inherits from `DbRepositoryBase` and use it.
 
 See [example](https://github.com/izayoijiichan/Izayoi.Data.DbCommandAdapter/wiki/Example.DbRepository)
 
+## Other
+
 - Can it be used with other libraries?
 
 Can be used together.  
