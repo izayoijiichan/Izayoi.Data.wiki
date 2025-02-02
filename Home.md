@@ -142,4 +142,5 @@ A Database with a package that implements classes that inherit from the `DbComma
 
 ## FAQ
 
-[[FAQ]]
+- [DB](FAQ.DB)
+- [Timestamped Objects](FAQ.TimestampedObjects)
