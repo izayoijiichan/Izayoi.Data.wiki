@@ -27,10 +27,10 @@
   - [UncomparableStructPack‐4](Izayoi.Data.Packs.UncomparableStructPack‐4)
   - [UncomparableStructPack‐5](Izayoi.Data.Packs.UncomparableStructPack‐5)
 - Izayoi.Data.TimestampedObjects
+  - [TimestampedString](Izayoi.Data.TimestampedObjects.TimestampedString)
   - [ComparableTimestampedStruct](Izayoi.Data.TimestampedObjects.ComparableTimestampedStruct)
   - [ComparableTimestampedClass](Izayoi.Data.TimestampedObjects.ComparableTimestampedClass)
   - [ComparableTimestampedObject](Izayoi.Data.TimestampedObjects.ComparableTimestampedObject)
-  - [TimestampedString](Izayoi.Data.TimestampedObjects.TimestampedString)
   - [UncomparableTimestampedStruct](Izayoi.Data.TimestampedObjects.UncomparableTimestampedStruct)
   - [UncomparableTimestampedClass](Izayoi.Data.TimestampedObjects.UncomparableTimestampedClass)
   - [UncomparableTimestampedObject](Izayoi.Data.TimestampedObjects.UncomparableTimestampedObject)
@@ -63,9 +63,9 @@ Examples
   - [UncomparableStructPack-4](Example.UncomparableStructPack%E2%80%904)
   - [UncomparableStructPack-5](Example.UncomparableStructPack%E2%80%905)
 - Timestamped Objects
+  - [TimestampedString](Example.TimestampedString)
   - [ComparableTimestampedStruct](Example.ComparableTimestampedStruct)
   - [ComparableTimestampedClass](Example.ComparableTimestampedClass)
-  - [TimestampedString](Example.TimestampedString)
   - [UncomparableTimestampedStruct](Example.UncomparableTimestampedStruct)
   - [UncomparableTimestampedClass](Example.UncomparableTimestampedClass)
   - [UncomparableTimestampedObject](Example.UncomparableTimestampedObject)
