@@ -72,3 +72,4 @@ Examples
 - [DataValidator](Example.DataValidator)
 
 [[FAQ]]
+- [[Timestamped Objects]](FAQ.TimestampedObjects)
