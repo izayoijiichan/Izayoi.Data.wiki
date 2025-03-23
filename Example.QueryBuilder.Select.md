@@ -450,11 +450,11 @@
                 .AddField("*");
 
         // query:
-        //   WITH WITH cte_users1(id, name) AS (
+        //   WITH cte_users1(id, name) AS (
         //     SELECT id, name
         //     FROM users
         //   ),
-        //   WITH WITH cte_users2(id, name) AS (
+        //   WITH cte_users2(id, name) AS (
         //     SELECT id, name
         //     FROM cte_users1
         //   )
