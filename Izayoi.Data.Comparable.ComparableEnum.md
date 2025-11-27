@@ -73,5 +73,5 @@ Object -> ValueType -> [Enum](https://learn.microsoft.com/en-us/dotnet/api/syste
 
 |Product|Versions|
 |--|--|
-|.NET|8, 9|
+|.NET|8, 9, 10|
 |.NET Standard|2.0, 2.1|
