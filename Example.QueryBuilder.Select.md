@@ -446,7 +446,7 @@
             );
 
             select19
-                .SetFrom("cte_users")
+                .SetFrom("cte_users2")
                 .AddField("*");
 
         // query:
@@ -478,7 +478,7 @@
             );
 
             select20
-                .SetFrom("cte_users")
+                .SetFrom("cte")
                 .AddField("*");
 
         // query:
