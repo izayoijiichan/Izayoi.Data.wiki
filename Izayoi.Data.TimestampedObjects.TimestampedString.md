@@ -87,5 +87,5 @@ The order of comparison is `Timestamp` first, `Value` second.
 
 |Product|Versions|
 |--|--|
-|.NET|8, 9|
+|.NET|8, 9, 10|
 |.NET Standard|2.0, 2.1|
